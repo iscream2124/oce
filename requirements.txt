@@ -1,0 +1,7 @@
+streamlit>=1.28.0
+mineru[core]>=0.3.0
+pathlib
+tempfile
+zipfile
+shutil
+subprocess
